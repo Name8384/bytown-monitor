@@ -1,0 +1,2 @@
+Q1: Using max_check_attempts 1 is fine for this lab because we can use it to our advantage since it lets Nagios detect a problem quickly. In production it is a bad idea because temporary network problems could cause false positives.
+Q2: The component that was broken was the target web server container. The reason why it broke is because both services depended on the same container and when it stopped both checks failed. This shows that multiple alerts can come from one problem instead of separate problems.
